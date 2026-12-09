@@ -2,7 +2,7 @@
 
 Draft for discussion. We’re proposing a WG-forming BoF at IETF 128. We want to find out if operators see the same problem, if there’s a small piece of work the IETF should take on, and who would help do it.
 
-As [Adrian Farrel put it after the IETF 127 side meeting](https://mailarchive.ietf.org/arch/msg/ainetops/gjceCW1LIKd_98bj6a-ucN-Y5ls/), AINETOPS is about using AI to operate networks; ICON is about observing and controlling the agents themselves.
+AINETOPS is about using AI to operate networks. ICON is about observing and controlling the agents themselves.
 
 **Name:** AI-enabled Network Operations (AINETOPS)  
 **Requested area:** OPS, subject to AD confirmation  
@@ -40,7 +40,7 @@ Say we approve moving a VPN to get its one-way delay below 20 ms. Before the cha
 
 Keep the authorization and device controls we already have. [AGENTPROTO -01 §§5–6](https://datatracker.ietf.org/doc/html/draft-ietf-agentproto-usecases-requirements-01#section-5) already lists authorization checkpoints and reporting whether cancellation took effect, and relies on OAuth/WIMSE work for authorization. The question we’re asking is what happened to the network after the agent stopped: did the device commit the change, what’s still in effect, and do we have fresh evidence that the service recovered? We’d check the existing task and result interfaces with NMOP and coordinate any management bindings with NETCONF, NETMOD and OPSAWG as needed. We’re not proposing changes to MCP or A2A.
 
-**Proposed wording to agree with ICON before filing:** ICON may observe an agent or ask it to stop. AINETOPS would cover what systems need to exchange about the specific network change and its result. If a device already committed the change, stopping the agent doesn’t undo it. Reversing it is a separate network change: check current state and use the existing authorization process. There’s no need for a new authorization protocol in this case. See [Mahesh’s guidance](https://mailarchive.ietf.org/arch/msg/ainetops/HTt_jE4J2hBKI8QGd_JG36sunrY/).
+**Proposed wording to agree with ICON before filing:** ICON may observe an agent or ask it to stop. AINETOPS would cover what systems need to exchange about the specific network change and its result. If a device already committed the change, stopping the agent doesn’t undo it. Reversing it is a separate network change: check current state and use the existing authorization process. There’s no need for a new authorization protocol in this case. For the background, see [Adrian Farrel’s side-meeting follow-up](https://mailarchive.ietf.org/arch/msg/ainetops/gjceCW1LIKd_98bj6a-ucN-Y5ls/) and [Mahesh’s guidance](https://mailarchive.ietf.org/arch/msg/ainetops/HTt_jE4J2hBKI8QGd_JG36sunrY/).
 
 ## Information for IAB/IESG
 
