@@ -8,7 +8,7 @@ When independently built systems plan, apply, and verify a network change, the s
 
 ## Scope and deliverable
 
-The proposed WG would start with a network change and its verification across independent implementations. Its one candidate Standards Track deliverable is a specification for the information those implementations need to exchange about that change:
+AINETOPS focuses on what independently built systems need to exchange about a network change and its verified outcome. General agent supervision is out of scope. The one candidate Standards Track deliverable is a specification for the information those implementations need to exchange about that change:
 
 - The exact change and affected network resources, with a reference to the existing approval.
 - The network state used to validate the change and enough context to tell whether that validation still applies.
