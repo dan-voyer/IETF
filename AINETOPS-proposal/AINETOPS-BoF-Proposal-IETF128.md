@@ -2,6 +2,8 @@
 
 Draft for discussion. We’re proposing a WG-forming BoF at IETF 128. We want to find out if operators see the same problem, if there’s a small piece of work the IETF should take on, and who would help do it.
 
+As [Adrian Farrel put it after the IETF 127 side meeting](https://mailarchive.ietf.org/arch/msg/ainetops/gjceCW1LIKd_98bj6a-ucN-Y5ls/), AINETOPS is about using AI to operate networks; ICON is about observing and controlling the agents themselves.
+
 **Name:** AI-enabled Network Operations (AINETOPS)  
 **Requested area:** OPS, subject to AD confirmation  
 **Duration:** 120 minutes proposed  
