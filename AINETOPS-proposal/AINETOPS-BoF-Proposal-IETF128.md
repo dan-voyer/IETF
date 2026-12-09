@@ -6,7 +6,10 @@ Draft for discussion. We’re proposing a WG-forming BoF at IETF 128. We want to
 **Requested area:** OPS, subject to AD confirmation  
 **Duration:** 120 minutes proposed  
 **Planning estimate:** 80–120 attendees, carried over from IETF 127; confirm before filing  
-**Proponents, session chairs and conflicts:** Confirm before filing. Check NMOP, OPSAWG, NETCONF, NETMOD, and any ICON or AGENTPROTO session with overlapping participants.  
+**Responsible AD and proponents:** To be confirmed before filing.  
+**BoF chairs:** TBD.  
+**Technical overlap to review:** NMOP, OPSAWG, NETCONF, NETMOD, AGENTPROTO, AUDIT, and ICON.  
+**Scheduling conflicts:** Confirm chair and key participant conflicts separately before filing.  
 **Deadlines:** [January 12 initial request; January 22 at 23:59 UTC for revised requests](https://datatracker.ietf.org/meeting/128/important-dates/).
 
 ## What problem are we trying to solve?
@@ -37,15 +40,24 @@ Keep the authorization and device controls we already have. [AGENTPROTO -01 §§
 
 **Proposed wording to agree with ICON before filing:** ICON may observe an agent or ask it to stop. AINETOPS would cover what systems need to exchange about the specific network change and its result. If a device already committed the change, stopping the agent doesn’t undo it. Reversing it is a separate network change: check current state and use the existing authorization process. There’s no need for a new authorization protocol in this case. See [Mahesh’s guidance](https://mailarchive.ietf.org/arch/msg/ainetops/HTt_jE4J2hBKI8QGd_JG36sunrY/).
 
+## Information for IAB/IESG
+
+1. **What already exists?** NETCONF and NACM provide configuration operations and access controls; YANG-Push can report observations. Generic task, authorization, and audit mechanisms can carry parts of the workflow. The [Task and Evidence Information Model](https://datatracker.ietf.org/doc/draft-sun-ainetops-task-and-evidence-model/01/) and [China Unicom’s verification draft](https://datatracker.ietf.org/doc/draft-zhsp-ainetops-ai-agent-behavior-verification/00/) are inputs for testing how much can be reused.
+2. **What changes to existing protocols are needed?** None are proposed at this stage. Test existing interfaces and extension points first. If the VPN case identifies a change to a protocol or model owned elsewhere, take it to the group or organization that owns it.
+3. **What would be new?** No new protocol is proposed. The candidate work is the network-specific information a receiver needs to match evidence to the exact change and tell whether it still applies. Use [the VPN gap analysis](https://datatracker.ietf.org/doc/draft-chintha-ainetops-change-handoff/00/) to test that gap before choosing a binding or format.
+4. **What has been implemented?** IETF 127 demonstrated the A2A planning handoff and read-only MCP access, including rejection of a request that named the wrong active plan. The next test is independent verification across implementations after applying a change in a lab. We are not claiming live deployment or a second verifier.
+
+**Why a WG, and where?** If existing mechanisms suffice and only the operational experiment remains, consider NMOP or another existing venue. If the experiment exposes a standards gap, compare the scope with existing OPS and related WG charters before deciding whether a dedicated WG is needed. The [proposed IETF 128 charter](AINETOPS-Proposed-Charter-IETF128.md) describes what a dedicated WG would do if that is the outcome.
+
 ## Proposed agenda
 
 - 10 min: Note Well, purpose and changes since IETF 127
 
 - 20 min: Operator problems and implementation experience
 
-- 25 min: VPN walkthrough and what existing mechanisms cover
+- 15 min: VPN walkthrough and what existing mechanisms cover
 
-- 20 min: Proposed charter and the AINETOPS/ICON boundary
+- 30 min: Proposed charter and the AINETOPS/ICON boundary
 
 - 30 min: Open discussion: remaining gap, deliverables and venue
 
@@ -53,4 +65,8 @@ Keep the authorization and device controls we already have. [AGENTPROTO -01 §§
 
 ## What we want to ask the room
 
-Do operators see a gap that needs IETF work? Is this scope narrow enough, and should a new WG or an existing one do it? Who can bring an operator case, help write or review the text, or build an independent implementation for the test? We should record those commitments separately from general support. [Mailing list archive](https://mailarchive.ietf.org/arch/browse/ainetops/) · [IETF 127 proposal](https://datatracker.ietf.org/doc/bofreq-schott-ainetops/01/).
+1. Do operators see a network-change interoperability gap that needs IETF work?
+2. Is the proposed charter scoped to that gap? Should it go to an existing WG, a new WG, or stay an experiment for now?
+3. Who will bring an operator case, edit or review text, or implement an independent verifier? Record those commitments separately from general support.
+
+[Mailing list archive](https://mailarchive.ietf.org/arch/browse/ainetops/) · [IETF 127 proposal](https://datatracker.ietf.org/doc/bofreq-schott-ainetops/01/).
