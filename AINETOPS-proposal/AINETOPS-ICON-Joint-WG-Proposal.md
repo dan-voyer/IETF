@@ -1,5 +1,7 @@
 # AINETOPS and ICON: Proposal for a Common Working Group
 
+> **Historical reference.** Earlier discussion proposal for a joint AINETOPS/ICON working group. It is not the current IETF 128 proposal. For current review, see the [IETF 128 BoF request](AINETOPS-BoF-Proposal-IETF128.md) and [proposed charter](AINETOPS-Proposed-Charter-IETF128.md).
+
 6 November 2026
 
 > **For discussion with AINETOPS and ICON participants.** This proposal does not represent community or IETF consensus. The working group name and document adoption remain open.

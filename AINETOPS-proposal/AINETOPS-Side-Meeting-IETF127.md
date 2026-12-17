@@ -1,5 +1,7 @@
 # AINETOPS IETF 127 Side-Meeting Proposal
 
+> **Historical reference.** IETF 127 side-meeting proposal. It is not a BoF request. For current review, see the [IETF 128 BoF request](AINETOPS-BoF-Proposal-IETF128.md) and [proposed charter](AINETOPS-Proposed-Charter-IETF128.md).
+
 **Title:** AINETOPS: Network-Agent Interoperability and Alignment with ICON
 
 **Description:**

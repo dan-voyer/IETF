@@ -1,5 +1,7 @@
 # AINETOPS BoF Request — IETF 127
 
+> **Historical reference.** IETF 127 BoF request text. Retained for historical reference. For current review, see the [IETF 128 BoF request](AINETOPS-BoF-Proposal-IETF128.md) and [proposed charter](AINETOPS-Proposed-Charter-IETF128.md).
+
 ## Name
 
 AI-enabled Network Operations (AINETOPS)
@@ -76,5 +78,5 @@ The BoF will assess whether the operational problem and scope are clear, whether
 - [Mailing list](https://mailman3.ietf.org/mailman3/lists/ainetops.ietf.org/) and [archive](https://mailarchive.ietf.org/arch/browse/ainetops/)
 - [Detailed BoF proposal, including discussion questions](https://github.com/dan-voyer/IETF/blob/main/AINETOPS-proposal/AINETOPS-BoF-Proposal-IETF127.md)
 - [Proposed charter](https://github.com/dan-voyer/IETF/blob/main/AINETOPS-proposal/AINETOPS-Proposed-Charter.md)
-- [AINETOPS problem-statement working text](https://github.com/dan-voyer/IETF/blob/main/AINETOPS-proposal/draft-xxx-ainetops-problem-statement-00-v1.md)
+- [AINETOPS problem-statement working text (v2)](https://github.com/dan-voyer/IETF/blob/main/AINETOPS-proposal/draft-xxx-ainetops-problem-statement-00-v2.md)
 - [Related document inventory](https://github.com/IETF-OPS-AD/AINETOPS), including potential inputs on use cases, ICON requirements, agent lifecycle, and agent-management models. Listing an input does not imply adoption or endorsement of its full scope.

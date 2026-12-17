@@ -1,5 +1,7 @@
 # AINETOPS BoF Proposal — IETF 127
 
+> **Historical reference.** IETF 127 detailed BoF proposal. Retained for historical reference. For current review, see the [IETF 128 BoF request](AINETOPS-BoF-Proposal-IETF128.md) and [proposed charter](AINETOPS-Proposed-Charter-IETF128.md).
+
 **Draft for discussion on ainetops@ietf.org. Not submitted.**
 
 ## Required details

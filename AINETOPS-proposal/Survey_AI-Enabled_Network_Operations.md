@@ -1,5 +1,7 @@
 # Survey of Agentic Network-Management Experience and Needs
 
+> **Historical reference.** Background survey prepared for IETF 127. It does not define the current BoF scope. For current review, see the [IETF 128 BoF request](AINETOPS-BoF-Proposal-IETF128.md) and [proposed charter](AINETOPS-Proposed-Charter-IETF128.md).
+
 Prepared to inform the proposed AINETOPS BoF at IETF 127 | September 2026
 
 ## Purpose and instructions
