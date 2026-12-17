@@ -18,6 +18,8 @@ AINETOPS is about using AI to operate networks. ICON is about observing and cont
 
 Say one agent proposes a network change, a controller applies it, and another system checks the result. If those pieces come from different implementations, can the last system tell what was approved, whether the plan was still safe when it ran, what the device actually committed, and whether the service recovered? A task marked complete doesn’t tell me all of that. The [AINETOPS problem statement, revision 01](https://datatracker.ietf.org/doc/html/draft-rqd-ainetops-problem-statement-01) describes the use case and maps the requirements to work that already exists.
 
+For the VPN walkthrough, we’d map four roles: an agent proposes the change, a validator checks the plan against current state, an existing controller applies it, and a separate system verifies the result. These are roles, not a prescribed architecture or a requirement to deploy four separate components. The [Network Management Agent architecture draft](https://datatracker.ietf.org/doc/draft-zhao-nmop-network-management-agent/) gives us one way to describe where the roles fit with existing management and control systems.
+
 ## What we’ve tried so far
 
 At the IETF 127 Hackathon, we used A2A to hand a capacity-planning task from one team’s agent to another and MCP to read the network data. One of the more useful results was a failed test: the request passed the schema check but referred to the wrong active plan, so the planner rejected it. We could exchange the task and the simulated result. We didn’t test what happens when the change is applied to a network. [Hackathon results](https://datatracker.ietf.org/meeting/127/materials/slides-127-hackathon-sessd-ainetops-network-management-agent-interoperability-00) · [Test cases](https://mailarchive.ietf.org/arch/msg/ainetops/17k5F8IK0411Q47vZNHvy9ug_RM/)
@@ -36,7 +38,7 @@ Give a second implementation the record of the queue rollback. Then repeat the t
 
 1. **Start with operator cases.** Use them to show what existing mechanisms already cover and where two implementations still can’t agree on what a change or its evidence means.
 
-2. **One candidate Standards Track item: what to exchange about a network change.** Can the next system identify the exact change and target, link it to the existing approval, see what state the validation relied on, and distinguish what was requested, committed, reversed and observed? We’d define only what the VPN test shows is missing. Start with the interfaces we already have before choosing a binding. No new protocol or common graph is assumed.
+2. **One candidate Standards Track item: what to exchange about a network change.** Can the next system identify the exact change and target, link it to the existing approval, see what state the validation relied on, and distinguish what was requested, committed, reversed and observed? We’d define only what the VPN test shows is missing. Compare the [NTI/YANG proposal](https://datatracker.ietf.org/doc/html/draft-zhao-nmop-nma-nti-yang-00) and the [A2A schema proposal](https://datatracker.ietf.org/doc/html/draft-huang-ainetops-agent-schema-interfaces-01) alongside existing management records. At each step, show what those mechanisms already carry and what an independent receiver still can’t establish, if anything. The drafts are inputs to the walkthrough; we’re not choosing a binding, defining a general agent architecture, or assuming a new protocol or common graph.
 
 3. **Candidate follow-up if the BoF goes ahead.** Try it with two independently built implementations. Show a valid change, then try an approval for the wrong proposal, a stale plan, a reversal that would break a dependency, a rollback record that points to the wrong edit in the same window, and a reading that is stale, from the wrong interface, or reports the wrong statistic. Check that the system either stops the unsafe change or says it can’t verify the result, as appropriate. If the existing interfaces can already do this unambiguously, we should use them.
 
@@ -61,7 +63,7 @@ Keep the authorization and device controls we already have. [AGENTPROTO -01 §§
 
 - 20 min: Operator problems and implementation experience
 
-- 15 min: VPN walkthrough and what existing mechanisms cover
+- 15 min: VPN walkthrough: agent and controller roles, what existing interfaces cover, and what remains to test
 
 - 30 min: Proposed charter and the AINETOPS/ICON boundary
 
